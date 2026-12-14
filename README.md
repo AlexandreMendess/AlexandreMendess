@@ -1,34 +1,45 @@
-# Hi there, I'm Alexandre Mendes 👋
+Hi there, I'm Alexandre Mendes 👋
 
-Hello! I am a Senior Software Engineer specializing in Front-end development, building fast, scalable, and secure solutions using JavaScript and TypeScript.
+Senior Software Engineer | Frontend & Full-Stack Architecture
 
-### 🚀 About Me
+👨‍💻 About Me
 
-Currently, I work as a Senior Software Engineer at Accenture. Throughout my career, I've had the opportunity to build and optimize web applications that impact the lives of millions of users across highly critical sectors.
+I am a Senior Software Engineer with 6+ years of experience architecting and delivering fast, resilient, and scalable web applications across the financial, automotive, auditing, and public sectors.
 
-My core expertise lies in Angular and Reactive Programming (RxJS). I have a strong track record of solving complex performance bottlenecks in legacy systems for major global and national clients, including Banco do Brasil, Banco BV, and Toyota Motor Corporation.
+Currently working at Accenture, I build distributed backend microservices in Java 21 & Spring Boot alongside high-performance frontends in Angular & TypeScript. Previously, I led frontend modernization initiatives for enterprise platforms such as Deloitte's Findings and Toyota Motor Corporation's vehicle administration portal.
 
-Besides my deep knowledge of Angular, I am also highly adaptable and proficient in Vue.js and React.js. My background includes developing large-scale features for national platforms like Dataprev and Gov.br, as well as building robust document management SaaS solutions.
+🔭 Currently working on: API-First microservices with Java 21, Spring Boot, Apache Kafka, Redis, and scalable Angular/TypeScript ecosystems.
 
-In every project I engage with, my main goals are to ensure accessibility, efficiency, and security—always enhancing performance, optimizing architecture, and providing the best possible user experience.
+⚡ Core strengths: Frontend performance optimization, reactive programming (RxJS), legacy system modernization (NX monorepos), automated testing (Unit & E2E), web accessibility (a11y), and application security hardening.
 
-In my free time, I truly enjoy contributing to the tech community by mentoring and helping developers who are just starting out.
+🌍 Community & Open Source: Active contributor to open-source documentation (Kof4j) and speaker/community member at GDG Recife (Google Developers Group).
 
-🛠️ Core Tech Stack:
+🤝 Open to: Remote Senior Software Engineer opportunities (Frontend-focused or Full-Stack) where clean architecture, asynchronous collaboration, and engineering ownership are valued.
 
-- Angular: 5 years.
-- React: 2 years.
-- Vue: 1 year.
-- Java : 2 years.
-- Javascript: 6 years.
-- Typescript: 5 years.
+🛠️ Tech Stack
 
-### 🌐 Languages
-* Portuguese: Native
-* English: Professional Working
-* Spanish: Elementary
+Languages
 
-### 📫 Connect with Me
+Frontend & Architecture
 
-* LinkedIn: https://www.linkedin.com/in/alexandre-mendes-93b314206
-* Email: ale.mendes.rl@gmail.com
+Backend, Messaging & Caching
+
+Testing & DevOps
+
+🏗️ Engineering Focus & Impact
+
+Enterprise Modernization: Migrated legacy server-rendered platforms (Razor / Velocity) into modular Angular + Nx architectures serving millions of users.
+
+Performance & Memory Profiling: Refactored complex reactive streams (RxJS) and HTTP lifecycles to eliminate memory leaks and achieve sub-second UI responsiveness.
+
+End-to-End Delivery: Designed and implemented BFF (Backend-for-Frontend) and domain microservices using Java 21, Spring Boot, Kafka, and Redis, backed by automated Unit and E2E test suites.
+
+Technical Leadership: Led code reviews, authored architecture documentation, and mentored early-career engineers on clean code and reactive patterns.
+
+📊 GitHub Stats
+
+📫 Get in Touch
+
+LinkedIn: linkedin.com/in/alexandre-mendes-93b314206
+
+Email: ale.mendes.rl@gmail.com
